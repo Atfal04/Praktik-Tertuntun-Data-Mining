@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Konstanta aplikasi
-MODEL_PATH = "D:\OneDrive\Documents\Praktikum Data Mining\Pertemuan 10\Prakrik tertuntun\model_ipk.pkl"
+MODEL_PATH = "model_ipk_pipeline.pkl"
 FITUR = ["IPS1", "IPS2", "IPS3"]
 RENTANG_LATIH = {
     "IPS1": (2.40, 3.80),
